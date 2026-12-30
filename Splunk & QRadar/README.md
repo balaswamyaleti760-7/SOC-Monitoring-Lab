@@ -1,4 +1,4 @@
-# SOC-Writeups
+# SOC Monitoring Lab
 Hands-on SOC analyst investigations using Splunk, IBM QRadar, and Wireshark, covering SIEM monitoring, log analysis, failed login detection, AQL queries, correlation rules, network traffic analysis…
 
 # Failed Login Detection and Investigation — Splunk & IBM QRadar
