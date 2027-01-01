@@ -1,4 +1,4 @@
-# Wireshark Network Traffic Analysis
+# Network Traffic Analysis - Wireshark
 
 A practical packet-analysis using **Wireshark** and the supplied `scanme.pcapng` capture. The exercises inspect HTTP, DNS, ICMP, and TCP traffic and document the investigation workflow with screenshots.
 
