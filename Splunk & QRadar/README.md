@@ -140,12 +140,9 @@ The screenshot shows the resulting distribution and ranking. Usernames and relat
 - Identifying usernames, IP addresses, and selected host details are obscured in the distributed screenshots.
 
 
-```
-
 ## Disclaimer
 
 This project is for educational purposes and authorized lab practice only. Do not access or test systems without permission.
 
----
 
 **Learn · Detect · Investigate · Document**
